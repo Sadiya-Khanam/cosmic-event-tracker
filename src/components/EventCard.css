@@ -1,0 +1,40 @@
+.event-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+}
+
+.event-card h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.event-card p {
+  margin: 0.3rem 0;
+}
+
+.event-card p strong {
+  margin-right: 0.4rem;
+}
+
+.hazard-yes {
+  color: red;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+.hazard-no {
+  color: green;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 5px;
+}

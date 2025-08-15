@@ -1,12 +1,85 @@
-# React + Vite
+## Cosmic Event Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple React app that shows upcoming Near-Earth Objects (NEOs) using NASA’s API.
 
-Currently, two official plugins are available:
+It displays a list of asteroids with their name, estimated diameter, closest approach date, and hazardous status.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+You can click on any asteroid to see more details in a modal.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Fetches NEO data for the current date + next 2 days.
+
+Shows name, estimated diameter, closest approach, and hazard status.
+
+Shows error messages if API fails or data is missing.
+
+Loading spinner while data is being fetched.
+
+Click on an asteroid to see detailed info in a modal.
+
+
+## Technologies
+
+React.js
+
+CSS 
+
+NASA NEO API for data
+
+
+## Project Structure
+
+
+COSMIC-EVENT-TRACKER
+
+│
+
+├── node_modules
+
+
+├── public
+
+└── src
+
+    ├── api
+    
+    │   └── nasaApi.js
+    
+    ├── assets
+    
+    ├── components
+    
+    │   ├── EventCard.css
+    
+    │   ├── EventCard.jsx
+    
+    │   ├── EventDetailModal.css
+    
+    │   ├── EventDetailModal.jsx
+    
+    │   ├── EventList.css
+    
+    │   ├── EventList.jsx
+    
+    │   ├── Header.css
+    
+    │   ├── Header.jsx
+    
+    │   ├── LoadingSpinner.css
+    
+    │   └── LoadingSpinner.jsx
+    
+    ├── pages
+    
+    │   ├── Home.css
+    
+    │   └── Home.jsx
+    
+    ├── App.css
+    
+    ├── App.jsx
+    
+    ├── index.css
+    
+    └── main.jsx

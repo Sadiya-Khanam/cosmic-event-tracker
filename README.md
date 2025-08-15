@@ -31,16 +31,16 @@ NASA NEO API for data
 ## Project Structure
 
 
-COSMIC-EVENT-TRACKER
+  COSMIC-EVENT-TRACKER
 
-│
+  │
 
-├── node_modules
+  ├── node_modules
+  
 
-
-├── public
-
-└── src
+  ├── public
+ 
+  └── src
 
     ├── api
     
